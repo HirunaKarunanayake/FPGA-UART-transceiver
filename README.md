@@ -79,6 +79,3 @@ vsim -c uart_tb -do "run -all"
 - `data_in` in `uart_top.v` is hardcoded; could be extended to transmit
   switch/button input instead of a fixed test pattern.
 
-## License
-
-MIT
