@@ -1,0 +1,36 @@
+module uart_top (
+    input CLOCK_50,       // 50 MHz clock
+    input reset,          // reset input
+    input tx_start,       // button/switch
+    input [7:0] data_in,  // switches
+
+    output tx,            // UART TX pin
+    output [7:0] LED      // show received data
+);
+
+wire [7:0] rx_data;
+wire rx_done;
+
+// Instantiate TX
+uart_tx tx_inst (
+    .clk(CLOCK_50),
+    .reset(reset),
+    .tx_start(tx_start),
+    .tx_data(data_in),
+    .tx(tx),
+    .tx_busy()
+);
+
+// Instantiate RX (loopback)
+uart_rx rx_inst (
+    .clk(CLOCK_50),
+    .reset(reset),
+    .rx(tx),            // loop TX → RX
+    .rx_data(rx_data),
+    .rx_done(rx_done)
+);
+
+// Show received data on LEDs
+assign LED = rx_data;
+
+endmodule

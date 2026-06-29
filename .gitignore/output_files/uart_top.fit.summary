@@ -1,0 +1,10 @@
+I/O Assignment Analysis Status : Successful - Wed Apr 15 22:30:00 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : uart_top
+Top-level Entity Name : uart_top
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total pins : 27 / 154 ( 18 % )
+Total virtual pins : 0
+Total PLLs : 0 / 4 ( 0 % )

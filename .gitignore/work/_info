@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/hirun/Documents/ECD_FPGA
+vuart_rx
+!s110 1776274129
+!i10b 1
+!s100 <A0nnQTAf5iA4Ff=Yf;DW1
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I[@BZ^5UfVCa<6jPQoi^zl1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/hirun/Documents/Sem-4/ECD_FPGA
+w1775370544
+8uart_rx.v
+Fuart_rx.v
+!i122 56
+L0 1 79
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1776274129.000000
+!s107 uart_rx.v|
+!s90 -reportprogress|300|uart_rx.v|
+!i113 1
+Z4 tCvgOpt 0
+vuart_tb
+Z5 !s110 1776274130
+!i10b 1
+!s100 4g389@bQ0MhoS8zGA=^4o0
+R0
+IXJlfheEMk5BjmK`N>j[c^3
+R1
+R2
+w1776274113
+8uart_tb.v
+Fuart_tb.v
+!i122 58
+L0 3 59
+R3
+r1
+!s85 0
+31
+Z6 !s108 1776274130.000000
+!s107 uart_tb.v|
+!s90 -reportprogress|300|uart_tb.v|
+!i113 1
+R4
+vuart_tx
+R5
+!i10b 1
+!s100 FRnzg9_l;8SZ3G7ld?VJH0
+R0
+ISebVA;e<bkXeZ5l]dZGCQ3
+R1
+R2
+w1775370511
+8uart_tx.v
+Fuart_tx.v
+!i122 57
+L0 1 57
+R3
+r1
+!s85 0
+31
+R6
+!s107 uart_tx.v|
+!s90 -reportprogress|300|uart_tx.v|
+!i113 1
+R4
